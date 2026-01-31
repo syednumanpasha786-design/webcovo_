@@ -1,0 +1,186 @@
+/* ------------------ GLOBAL RESET ------------------ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box; /* ✅ CRITICAL mobile fix */
+}
+
+/* ------------------ General Body ------------------ */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #e6fefe, #fff);
+    color: #333;
+    overflow-x: hidden; /* ✅ prevent right cut */
+}
+
+/* ------------------ Header ------------------ */
+header {
+    background: linear-gradient(to right, #01f8d7, #c2f8fa, #01f8d7);
+    padding: 60px 180px;
+    text-align: center;
+    color: rgb(4, 4, 4);
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.98);
+    border: 4.5px solid #01f8d7;
+    border-radius: 60px;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+header .logo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 200px;
+    box-shadow: 0 10px 15px rgba(9, 9, 9, 0.99);
+}
+
+header .logo h1 {
+    font-size: 4rem;
+    letter-spacing: 2px;
+}
+
+/* ------------------ Container ------------------ */
+.container-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 55px 0;
+}
+
+.tagline {
+    background: linear-gradient(to right, #c6fefe, #fbefb4);
+    padding: 12px 78px;
+    font-family: cursive;
+    font-size: 1.3rem;
+    border-radius: 200px;
+    border: 3.5px solid #040404;
+    text-align: center;
+}
+
+/* ------------------ Main ------------------ */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 16px; /* ✅ smaller side margin */
+    gap: 35px;
+    width: 100%;
+}
+
+/* ------------------ Converter ------------------ */
+.converter-container {
+    background: #fff;
+    padding: 40px;
+    align-self: center;
+    border: 3.5px solid #aef8fc;
+    border-radius: 20px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.98);
+    width: 800px;
+    max-width: 88%;
+    text-align: center;
+}
+
+/* ------------------ Inputs ------------------ */
+input,
+select {
+    width: 100%;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 14px;
+    border: 2.5px solid #060606;
+    font-size: 1.2rem;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.98);
+}
+
+/* ------------------ COLOR INPUT FIX ------------------ */
+input[type="color"] {
+    height: 60px;              /* ✅ visible color box */
+    padding: 6px;              /* ✅ remove thin line issue */
+    cursor: pointer;
+}
+
+/* ------------------ Button ------------------ */
+#convert-btn {
+    background: linear-gradient(to right, #605e5e, #060606);
+    color: white;
+    padding: 20px 32px;
+    font-size: 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.948);
+    width: 100%;
+}
+
+/* ------------------ Result ------------------ */
+.result-container {
+    display: none;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 800px;
+    max-width: 100%;
+    text-align: center;
+}
+
+/* ------------------ Download ------------------ */
+#apk-download {
+    display: inline-block;
+    margin-top: 10px;
+    background: #0062ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/* ------------------ MOBILE FIXES ------------------ */
+@media (max-width: 768px) {
+
+    header {
+        padding: 30px 20px;
+        border-radius: 30px;
+    }
+
+    header .logo {
+        flex-direction: column;
+    }
+
+    header .logo img {
+        width: 100px;
+        height: 100px;
+    }
+
+    header .logo h1 {
+        font-size: 2.4rem;
+        text-align: center;
+    }
+
+    .tagline {
+        padding: 10px 18px;
+        font-size: 1rem;
+    }
+
+    .converter-container,
+    .result-container {
+        padding: 24px;
+        width: 100%;
+    }
+
+    input,
+    select {
+        font-size: 1rem;
+    }
+
+    input[type="color"] {
+        height: 52px;
+    }
+
+    #convert-btn {
+        font-size: 1.2rem;
+    }
+}
